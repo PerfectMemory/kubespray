@@ -36,7 +36,7 @@ spec:
         - "--multus-kubeconfig-file-host={{ multus_kubeconfig_file_host }}"
         - "--cni-version={{ multus_cni_version }}"
 {% if container_manager == 'crio' %}
-        - "--restart-crio=true"
+        - "--restart-crio=false"
 {% endif %}
         resources:
           requests:
